@@ -1,0 +1,78 @@
+{
+  "built_at": "Fri Aug 22 16:29:14 2025",
+  "method": "static_affine",
+  "alpha": 0.9,
+  "note": "Linked T = offset_d + 50 + alpha*(OurT \u2212 50); clamp [20,80].",
+  "domains": {
+    "Physical Function": {
+      "offset": -15.8,
+      "alpha": 0.9,
+      "breakpoints": [
+        {
+          "x": 30,
+          "y": 16.200000000000003
+        },
+        {
+          "x": 70,
+          "y": 52.2
+        }
+      ]
+    },
+    "Pain Interference": {
+      "offset": 11.5,
+      "alpha": 0.9,
+      "breakpoints": [
+        {
+          "x": 30,
+          "y": 43.5
+        },
+        {
+          "x": 70,
+          "y": 79.5
+        }
+      ]
+    },
+    "Ability to Participate in Social Roles": {
+      "offset": -4.6,
+      "alpha": 0.9,
+      "breakpoints": [
+        {
+          "x": 30,
+          "y": 27.4
+        },
+        {
+          "x": 70,
+          "y": 63.4
+        }
+      ]
+    },
+    "Anxiety": {
+      "offset": 0.0,
+      "alpha": 0.9,
+      "breakpoints": [
+        {
+          "x": 30,
+          "y": 32.0
+        },
+        {
+          "x": 70,
+          "y": 68.0
+        }
+      ]
+    },
+    "Depression": {
+      "offset": 0.0,
+      "alpha": 0.9,
+      "breakpoints": [
+        {
+          "x": 30,
+          "y": 32.0
+        },
+        {
+          "x": 70,
+          "y": 68.0
+        }
+      ]
+    }
+  }
+}
